@@ -8,6 +8,9 @@ BackEnd Documentation
 
 <details>
     <summary> Get Comments</summary>
+    <p><br>
+        This API is used to send the comments for a particular teacher when we display the individual teacher page.
+    </p>
     
 <h3>Target URL </h3>
     
@@ -25,6 +28,10 @@ BackEnd Documentation
 
 <details>
     <summary> Get Locations</summary>
+    <p><br>
+        This API is used to send the Locations of all the present teachers in the database. 
+        
+    </p>
     
 <h3>Target URL </h3>
     
@@ -42,6 +49,10 @@ BackEnd Documentation
 
 <details>
     <summary> Get Misc Images</summary>
+    <p><br>
+        This API is used to send the Images of all the present teachers in the database so that they can be displayed alongside the other information.
+        
+    </p>
     
 <h3>Target URL </h3>
     
@@ -59,6 +70,10 @@ BackEnd Documentation
 
 <details>
     <summary> Get Skills</summary>
+    <p><br>
+        This API is used to send the list of all Skills that are taught by the teachers. 
+        
+    </p>
     
 <h3>Target URL </h3>
     
