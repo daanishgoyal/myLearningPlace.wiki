@@ -2,7 +2,8 @@ BackEnd Documentation
 
 
 # Table Of Contents
-1. API Documentation
+1. [API Documentation](https://github.com/daanishgoyal/myLearningPlace/wiki/BackEnd-Documentation#api-documentation)
+
 
 # API Documentation
 
