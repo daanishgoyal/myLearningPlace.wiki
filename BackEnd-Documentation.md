@@ -5,3 +5,7 @@ BackEnd Documentation
 1. API Documentation
 
 # API Documentation
+
+
+> Get Comments
+
