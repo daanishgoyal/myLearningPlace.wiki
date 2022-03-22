@@ -8,7 +8,7 @@ BackEnd Documentation
 # API Documentation
 
 <details>
-    <summary> Greetings </summary>
+    <summary> <h2> Greetings </h2> </summary>
     <p><br>
         This API is used check if the Back-End Server is up successfully and running.
     </p>
@@ -28,7 +28,7 @@ BackEnd Documentation
 
 
 <details>
-    <summary> Register </summary>
+    <summary> <h2> Register </h2> </summary>
     <p> <br>
         This API is used to register a new learner in the database. This API contains four parameters:
         <ol>
@@ -92,7 +92,7 @@ localhost:8080 +/api/register
 
 
 <details>
-    <summary> Login </summary>
+    <summary> <h2> Login </h2> </summary>
     <p> <br>
         This API is used to login a learner that has previously registered in the database. This API accepts two parameters:
         <ol>
@@ -172,7 +172,7 @@ localhost:8080 +/api/login
 
 
 <details>
-    <summary> Search </summary>
+    <summary> <h2> Search </h2> </summary>
     <p> <br>
         This API is used to search teacher based on a city or a skill or both city and skill This API accepts one\two parameters:
         <ol>
