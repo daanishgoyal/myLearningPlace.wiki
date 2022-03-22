@@ -80,7 +80,7 @@ localhost:8080 +/api/register
 }
 ```     
 
-<h3> Respone Fields </h3>
+<h3> Response Fields </h3>
 
 | Field Name  | Description |  Datatype | Remarks |
 | ------------- | ------------- | ------------- | ------------- |
@@ -160,7 +160,7 @@ localhost:8080 +/api/login
 > }
 > ``` 
 
-<h3> Respone Fields </h3>
+<h3> Response Fields </h3>
 
 | Field Name  | Description |  Datatype | Remarks |
 | ------------- | ------------- | ------------- | ------------- |
@@ -361,7 +361,7 @@ localhost:8080 +/api/search
 > }
 > ```
  
-<h3> Respone Fields </h3>
+<h3> Response Fields </h3>
 
 | Field Name  | Description |  Datatype |
 | ------------- | ------------- | ------------- |
@@ -535,7 +535,7 @@ localhost:8080 +/api/search
 > ``` 
 
 
-<h3> Respone Fields </h3>
+<h3> Response Fields </h3>
 
 | Field Name  | Description |  Datatype | Remarks |
 | ------------- | ------------- | ------------- | ------------- |
@@ -671,7 +671,7 @@ localhost:8080 +/api/search
 > ``` 
 
 
-<h3> Respone Fields </h3>
+<h3> Response Fields </h3>
 
 | Field Name  | Description |  Datatype | Remarks |
 | ------------- | ------------- | ------------- | ------------- |
