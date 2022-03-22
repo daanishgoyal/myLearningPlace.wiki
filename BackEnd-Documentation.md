@@ -542,10 +542,144 @@ localhost:8080 +/api/search
 | data | Consists of the data entries created in the database | json | If the status is 200 |
 | error | Returns if any error caused while registering | error | Null, if no error is raised | 
 | message | Returns an error message/ status message | string | Null, if no error is raised | 
-| status | Status Code  | int | 200/401/404 | 
+| status | Status Code  | int | 200/406 | 
 </details>
 
 
 
+<details>
+    <summary> <h2> SearchBookingbyUserId <h2> </summary>
+    <p><br>
+        This API is used to search the booking appointments booked under by a user
+    </p>
+    
+<h3>Target URL </h3>
+   
+    localhost:8080 +/api/booking/search/userid
+
+   
+<h3>Request Method   </h3>
+    
+    Post
+  
+
+<h3> Request Header </h3>
+
+```json
+{
+    "userId" : "1",
+    "includePast" : "true"
+}
+```
+<h3> Request Fields </h3>
+
+| Field Name  | Description |  Datatype |
+| ------------- | ------------- | ------------- | 
+| userId | The Id of the user for which we aim to find the booking  | string |
+| includePast | if set to false, the search would show only upcoming bookings and discard the past bookings | string - boolean | 
+
+  
+<h3> Response Examples </h3>
+<h4> Case #1 - `includePast = False` </h4>
+
+> ```json
+> {
+>     "data": [
+>         {
+>             "BookingID": 6,
+>             "SkillID": 4,
+>             "TeacherID": 1,
+>             "SlotID": 7,
+>             "UserID": 2,
+>             "DateBooked": "2022-04-06T00:00:00-04:00"
+>         },
+>         {
+>             "BookingID": 9,
+>             "SkillID": 5,
+>             "TeacherID": 5,
+>             "SlotID": 4,
+>             "UserID": 2,
+>             "DateBooked": "2022-03-26T00:00:00-04:00"
+>         },
+>         {
+>             "BookingID": 16,
+>             "SkillID": 3,
+>             "TeacherID": 5,
+>             "SlotID": 16,
+>             "UserID": 2,
+>             "DateBooked": "2022-03-23T00:00:00-04:00"
+>         }
+>     ],
+>     "error": null,
+>     "includePast": false,
+>     "rows_affected": 3,
+>     "status": 200
+> }
+> ```     
+
+<h4> Case #2 - `includePast = True` </h4>
+
+> ```json
+> {
+>     "data": [
+>         {
+>             "BookingID": 6,
+>             "SkillID": 4,
+>             "TeacherID": 1,
+>             "SlotID": 7,
+>             "UserID": 2,
+>             "DateBooked": "2022-04-06T00:00:00-04:00"
+>         },
+>         {
+>             "BookingID": 7,
+>             "SkillID": 4,
+>             "TeacherID": 4,
+>             "SlotID": 6,
+>             "UserID": 2,
+>             "DateBooked": "2022-02-27T00:00:00-05:00"
+>         },
+>         {
+>             "BookingID": 8,
+>             "SkillID": 4,
+>             "TeacherID": 2,
+>             "SlotID": 7,
+>             "UserID": 2,
+>             "DateBooked": "2022-03-02T00:00:00-05:00"
+>         },
+>         {
+>             "BookingID": 9,
+>             "SkillID": 5,
+>             "TeacherID": 5,
+>             "SlotID": 4,
+>             "UserID": 2,
+>             "DateBooked": "2022-03-26T00:00:00-04:00"
+>         },
+>         {
+>             "BookingID": 16,
+>             "SkillID": 3,
+>             "TeacherID": 5,
+>             "SlotID": 16,
+>             "UserID": 2,
+>             "DateBooked": "2022-03-23T00:00:00-04:00"
+>         }
+>     ],
+>     "error": null,
+>     "includePast": true,
+>     "rows_affected": 5,
+>     "status": 200
+> }
+> ``` 
+
+
+<h3> Respone Fields </h3>
+
+| Field Name  | Description |  Datatype | Remarks |
+| ------------- | ------------- | ------------- | ------------- |
+| data | Consists of the data entries created in the database | json | If the status is 200 |
+| includePast | Consists of the boolean value sent in the request | boolean | |
+| error | Returns if any error caused while registering | error | Null, if no error is raised | 
+| rows_affected | Returns the number of bookings found | int | | 
+| status | Status Code | int | 200/404 | 
+</details>
 
 
