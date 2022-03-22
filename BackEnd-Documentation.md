@@ -491,10 +491,10 @@ localhost:8080 +/api/search
 
 ```json
 {
-    "userId" : "2",
-    "teacherId" : "5",
-    "skillId" : "3",
-    "slotId" : "16"
+    "userId" : "3",
+    "teacherId" : "2",
+    "skillId" : "4",
+    "slotId" : "2"
 }
 ```
 <h3> Request Fields </h3>
@@ -513,10 +513,18 @@ localhost:8080 +/api/search
 > ```json
 > {
 >     "data": {
->         "TeacherID": 5,
->         "SlotID": 16,
->         "UserID": 2,
->         "DateBooked": "2022-03-23T00:00:00-04:00"
+>         "BookingId": 31,
+>         "UserId": 3,
+>         "TeacherId": 2,
+>         "SkillId": 4,
+>         "SlotId": 2,
+>         "UserName": "XYZ LMN",
+>         "TeacherName": "Hester Hogan",
+>         "SkillName": "Chess",
+>         "SlotStartTime": "11:30 AM",
+>         "SlotEndTime": "12:30 AM",
+>         "SlotDay": "Sunday",
+>         "SlotDate": "2022-03-27"
 >     },
 >     "error": null,
 >     "rows_affected": 1,
@@ -586,33 +594,27 @@ localhost:8080 +/api/search
 > {
 >     "data": [
 >         {
->             "BookingID": 6,
->             "SkillID": 4,
->             "TeacherID": 1,
->             "SlotID": 7,
->             "UserID": 2,
->             "DateBooked": "2022-04-06T00:00:00-04:00"
+>             "UserName": "ABC DEF",
+>             "TeacherName": "Bertie Yates",
+>             "SkillName": "Basketball",
+>             "SlotStartTime": "3:00 PM",
+>             "SlotEndTime": "4:00 PM",
+>             "SlotDay": "Tuesday",
+>             "SlotDate": "2022-03-26"
 >         },
 >         {
->             "BookingID": 9,
->             "SkillID": 5,
->             "TeacherID": 5,
->             "SlotID": 4,
->             "UserID": 2,
->             "DateBooked": "2022-03-26T00:00:00-04:00"
->         },
->         {
->             "BookingID": 16,
->             "SkillID": 3,
->             "TeacherID": 5,
->             "SlotID": 16,
->             "UserID": 2,
->             "DateBooked": "2022-03-23T00:00:00-04:00"
+>             "UserName": "ABC DEF",
+>             "TeacherName": "Hester Hogan",
+>             "SkillName": "Music",
+>             "SlotStartTime": "5:30 PM",
+>             "SlotEndTime": "6:30 PM",
+>             "SlotDay": "Friday",
+>             "SlotDate": "2022-03-26"
 >         }
 >     ],
 >     "error": null,
 >     "includePast": false,
->     "rows_affected": 3,
+>     "rows_affected": 2,
 >     "status": 200
 > }
 > ```     
@@ -623,49 +625,36 @@ localhost:8080 +/api/search
 > {
 >     "data": [
 >         {
->             "BookingID": 6,
->             "SkillID": 4,
->             "TeacherID": 1,
->             "SlotID": 7,
->             "UserID": 2,
->             "DateBooked": "2022-04-06T00:00:00-04:00"
+>             "UserName": "ABC DEF",
+>             "TeacherName": "Bertie Yates",
+>             "SkillName": "Basketball",
+>             "SlotStartTime": "3:00 PM",
+>             "SlotEndTime": "4:00 PM",
+>             "SlotDay": "Tuesday",
+>             "SlotDate": "2022-03-26"
 >         },
 >         {
->             "BookingID": 7,
->             "SkillID": 4,
->             "TeacherID": 4,
->             "SlotID": 6,
->             "UserID": 2,
->             "DateBooked": "2022-02-27T00:00:00-05:00"
+>             "UserName": "ABC DEF",
+>             "TeacherName": "Hester Hogan",
+>             "SkillName": "Music",
+>             "SlotStartTime": "5:30 PM",
+>             "SlotEndTime": "6:30 PM",
+>             "SlotDay": "Friday",
+>             "SlotDate": "2022-03-26"
 >         },
 >         {
->             "BookingID": 8,
->             "SkillID": 4,
->             "TeacherID": 2,
->             "SlotID": 7,
->             "UserID": 2,
->             "DateBooked": "2022-03-02T00:00:00-05:00"
->         },
->         {
->             "BookingID": 9,
->             "SkillID": 5,
->             "TeacherID": 5,
->             "SlotID": 4,
->             "UserID": 2,
->             "DateBooked": "2022-03-26T00:00:00-04:00"
->         },
->         {
->             "BookingID": 16,
->             "SkillID": 3,
->             "TeacherID": 5,
->             "SlotID": 16,
->             "UserID": 2,
->             "DateBooked": "2022-03-23T00:00:00-04:00"
+>             "UserName": "ABC DEF",
+>             "TeacherName": "Larry Little",
+>             "SkillName": "Yoga",
+>             "SlotStartTime": "10:00 AM",
+>             "SlotEndTime": "11:00 AM",
+>             "SlotDay": "Sunday",
+>             "SlotDate": "2021-12-01"
 >         }
 >     ],
 >     "error": null,
 >     "includePast": true,
->     "rows_affected": 5,
+>     "rows_affected": 3,
 >     "status": 200
 > }
 > ``` 
