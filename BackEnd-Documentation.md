@@ -451,14 +451,99 @@ localhost:8080 +/api/search
   
 </details>
 
+<details>
+    <summary> Get Misc Images</summary>
+    <p><br>
+        This API is used to send the Images of all the present teachers in the database so that they can be displayed alongside the other information. 
+    </p>
+    
+<h3>Target URL </h3>
+    
+    localhost:8080 +/api/getMiscImages
+   
+<h3>Request Method   </h3>
+    
+    Get
+  
+<h3>Response    </h3>
+    
+    {"data": result}
+  
+</details>
+
+<details>
+    <summary> <h2> createBooking <h2> </summary>
+    <p><br>
+        This API is used to create/register a new booking appointment
+    </p>
+    
+<h3>Target URL </h3>
+   
+    localhost:8080 +/api/booking/create
+
+   
+<h3>Request Method   </h3>
+    
+    Post
+  
+
+<h3> Request Header </h3>
+
+```json
+{
+    "userId" : "2",
+    "teacherId" : "5",
+    "skillId" : "3",
+    "slotId" : "16"
+}
+```
+<h3> Request Fields </h3>
+
+| Field Name  | Description |  Datatype |
+| ------------- | ------------- | ------------- | 
+| userId | The Id of the user  | string |
+| teacherId | The Id of the teacher| string | 
+| skillId | The Id of the skill | string |
+| slotId | The Id of the slot | string |
+
+  
+<h3> Response Examples </h3>
+<h4> Case #1 - Booking Created Successfully </h4>
+
+> ```json
+> {
+>     "data": {
+>         "TeacherID": 5,
+>         "SlotID": 16,
+>         "UserID": 2,
+>         "DateBooked": "2022-03-23T00:00:00-04:00"
+>     },
+>     "error": null,
+>     "rows_affected": 1,
+>     "status": 200
+> }
+> ```     
+
+<h4> Case #2 - Booking Failed due to Invalid data in the request payload </h4>
+
+> ```json
+> {
+>     "message": "Data Validation failed. Booking failed.",
+>     "error": "Not Acceptable",
+>     "status": 406
+> }
+> ``` 
 
 
+<h3> Respone Fields </h3>
 
-
-
-
-
-
+| Field Name  | Description |  Datatype | Remarks |
+| ------------- | ------------- | ------------- | ------------- |
+| data | Consists of the data entries created in the database | json | If the status is 200 |
+| error | Returns if any error caused while registering | error | Null, if no error is raised | 
+| message | Returns an error message/ status message | string | Null, if no error is raised | 
+| status | Status Code  | int | 200/401/404 | 
+</details>
 
 
 
