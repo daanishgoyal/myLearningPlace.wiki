@@ -8,7 +8,7 @@ BackEnd Documentation
 # API Documentation
 
 <details>
-    <summary> <h2> Greetings </h2> </summary>
+    <summary>  Greetings  </summary>
     <p><br>
         This API is used check if the Back-End Server is up successfully and running.
     </p>
@@ -28,7 +28,7 @@ BackEnd Documentation
 
 
 <details>
-    <summary> <h2> Register </h2> </summary>
+    <summary>  Register  </summary>
     <p> <br>
         This API is used to register a new learner in the database. This API contains four parameters:
         <ol>
@@ -92,7 +92,7 @@ localhost:8080 +/api/register
 
 
 <details>
-    <summary> <h2> Login </h2> </summary>
+    <summary> Login </summary>
     <p> <br>
         This API is used to login a learner that has previously registered in the database. This API accepts two parameters:
         <ol>
@@ -172,7 +172,7 @@ localhost:8080 +/api/login
 
 
 <details>
-    <summary> <h2> Search </h2> </summary>
+    <summary> Search  </summary>
     <p> <br>
         This API is used to search teacher based on a city or a skill or both city and skill This API accepts one\two parameters:
         <ol>
@@ -472,7 +472,7 @@ localhost:8080 +/api/search
 </details>
 
 <details>
-    <summary> <h2> createBooking <h2> </summary>
+    <summary>  createBooking  </summary>
     <p><br>
         This API is used to create/register a new booking appointment
     </p>
@@ -556,7 +556,7 @@ localhost:8080 +/api/search
 
 
 <details>
-    <summary> <h2> SearchBookingbyUserId <h2> </summary>
+    <summary>  SearchBookingbyUserId  </summary>
     <p><br>
         This API is used to search the booking appointments booked under by a user
     </p>
