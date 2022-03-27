@@ -704,11 +704,11 @@ localhost:8080 +/api/search
 > {
 >     "data" : [
 >        {
->            "SlotID" :    
->	     "Day" :      "Monday"
+>            "SlotID" : 1
+>	     "Day" : "Monday"
 >	     "StartTime" : "5:00PM"
->            "EndTime" :   "5:30PM"
->	     "Date" :      23/12/2022
+>            "EndTime" : "5:30PM"
+>	     "Date" : 23/12/2022
 >        }
 >    ]
 >     "error": null,
