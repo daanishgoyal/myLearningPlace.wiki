@@ -671,4 +671,51 @@ localhost:8080 +/api/search
 | status | Status Code | int | 200/404 | 
 </details>
 
+<details>
+    <summary> Get Teacher Schedule </summary>
+    <p><br>
+        This API is used to send the list of all available booking slots that are available for every teacher. 
+    </p>
+    
+<h3>Target URL </h3>
+    
+    localhost:8080 +/api/getTeacherSchedule
+   
+<h3>Request Method   </h3>
+    
+    POST
+  
+<h3>Request Header </h3>
+    
+    {"teacher": 1}
+       
+<h3> Request Fields </h3>
+    
+| Field Name  | Description |  Datatype |
+| ------------- | ------------- | ------------- | 
+| teacher_id | The id of the teacher | int |
+
+<h3> Response Examples </h3>
+
+
+**Response body**
+
+> ```json
+> {
+>     "data" : [
+>        {
+    >           "SlotID" :    1
+    >		    "Day" :      "Monday"
+    >		    "StartTime" : "5:00PM"
+    >		    "EndTime" :   "5:30PM"
+    >		    "Date" :      23/12/2022
+>        }
+>    ]
+>     "error": null,
+>     "rows_affected": 2
+> }
+> ```
+</details>
+
+
 
