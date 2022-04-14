@@ -512,25 +512,30 @@ localhost:8080 +/api/search
 
 > ```json
 > {
+>     "confirmation_sent": true,
 >     "data": {
->         "BookingId": 31,
->         "UserId": 3,
->         "TeacherId": 2,
->         "SkillId": 4,
->         "SlotId": 2,
->         "UserName": "XYZ LMN",
->         "TeacherName": "Hester Hogan",
->         "SkillName": "Chess",
->         "SlotStartTime": "11:30 AM",
->         "SlotEndTime": "12:30 AM",
+>         "BookingId": 16,
+>         "UserId": 4,
+>         "TeacherId": 1,
+>         "SkillId": 5,
+>         "SlotId": 1,
+>         "UserName": "Tester_Bob Bobby",
+>         "UserEmail": "testuser.mylearningplace@gmail.com",
+>         "TeacherName": "Bertie Yates",
+>         "SkillName": "Zumba",
+>         "SlotStartTime": "10:00 AM",
+>         "SlotEndTime": "11:00 AM",
 >         "SlotDay": "Sunday",
->         "SlotDate": "2022-03-27"
+>         "SlotDate": "2022-04-17",
+>         "UserFirstName": "Tester_Bob",
+>         "BookingMessage": "Cleaning is a must"
 >     },
->     "error": null,
+>     "error_booking": null,
+>     "error_confirmation": null,
 >     "rows_affected": 1,
 >     "status": 200
 > }
-> ```     
+> ```
 
 <h4> Case #2 - Booking Failed due to Invalid data in the request payload </h4>
 
@@ -547,8 +552,10 @@ localhost:8080 +/api/search
 
 | Field Name  | Description |  Datatype | Remarks |
 | ------------- | ------------- | ------------- | ------------- |
+| confirmation_sent | If the confirmation email was sent | bool | null, if no error is raised | 
 | data | Consists of the data entries created in the database | json | If the status is 200 |
-| error | Returns if any error caused while registering | error | Null, if no error is raised | 
+| error_booking | Returns if any error caused while registering for a booking | error | Null, if no error is raised | 
+| error_confirmation | Returns if any error caused while sending the confirmation email | error | Null, if no error is raised | 
 | message | Returns an error message/ status message | string | Null, if no error is raised | 
 | status | Status Code  | int | 200/406 | 
 </details>
