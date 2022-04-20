@@ -724,5 +724,45 @@ localhost:8080 +/api/search
 > ```
 </details>
 
+<details>
+    <summary> Cancel Booking </summary>
+    <p><br>
+        This API is used to cancel a booking/appointment made by the user with the respective teacher.
+    </p>
+    
+<h3>Target URL </h3>
+    
+    localhost:8080 +/api/cancelbooking
+   
+<h3>Request Method   </h3>
+    
+    POST
+  
+<h3>Request Header </h3>
+    
+    {"bookingID": 1}
+       
+<h3> Request Fields </h3>
+    
+| Field Name  | Description |  Datatype |
+| ------------- | ------------- | ------------- | 
+| bookingID | The id of the booking made | int |
+
+<h3> Response Examples </h3>
+
+
+**Response body**
+
+> ```json
+> {
+>     "data" : booking cancelled
+>     "status": 200
+> }
+> ```
+</details>
+
+
+
+
 
 
